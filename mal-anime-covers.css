@@ -1916,3 +1916,31 @@
     background-image: url("https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx159831-cJUNqCqzuApc.png") !important;
 }
 
+/* Akudama Drive
+   MAL ID: 41433
+*/
+.data.image .link[href*="/anime/41433/"] {
+    background-image: url("https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx116566-PPIVQt359vQY.jpg") !important;
+}
+
+/* Aria the Animation
+   MAL ID: 477
+*/
+.data.image .link[href*="/anime/477/"] {
+    background-image: url("https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx477-CdKPHW7rGbUP.png") !important;
+}
+
+/* Kono Sekai no Katasumi ni
+   MAL ID: 15227
+*/
+.data.image .link[href*="/anime/15227/"] {
+    background-image: url("https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx15227-1tG3lhprG0A9.jpg") !important;
+}
+
+/* Nodame Cantabile
+   MAL ID: 1698
+*/
+.data.image .link[href*="/anime/1698/"] {
+    background-image: url("https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx1698-VhVaiOLkcGCp.jpg") !important;
+}
+

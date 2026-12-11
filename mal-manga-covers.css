@@ -572,3 +572,17 @@
     background-image: url("https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx87423-gPNtu8QbGped.jpg") !important;
 }
 
+/* Aria
+   MAL ID: 81
+*/
+.data.image .link[href*="/manga/81/"] {
+    background-image: url("https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30081-oCRaPkTGq4vP.jpg") !important;
+}
+
+/* Nodame Cantabile
+   MAL ID: 419
+*/
+.data.image .link[href*="/manga/419/"] {
+    background-image: url("https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30419-lT7p72ItXPNK.jpg") !important;
+}
+
